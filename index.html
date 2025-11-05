@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taylor Swift Website</title>
+  <!-- Liên kết đến file CSS để định dạng giao diện -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!--  Thêm nhạc nền tự động phát khi mở trang -->
+  <!-- autoplay: tự phát / loop: phát lặp lại / hidden: ẩn trình phát -->
+  <audio autoplay loop hidden src="assets/audio/songturnonwithweb.mp3"></audio>
+
+  <!--  Video nền toàn màn hình -->
+  <!-- muted: tắt tiếng / playsinline: cho phát trực tiếp trên điện thoại -->
+  <video autoplay loop muted playsinline class="dinhdangvideo">
+    <source src="assets/videos/TheEras.mp4" type="video/mp4">
+  </video>
+
+  <!-- (Tuỳ chọn) Lớp phủ nhẹ giúp chữ nổi bật hơn -->
+  <div class="overlay"></div>
+
+  <!--  Phần đầu trang: tiêu đề & mô tả -->
+  <header>
+    <h1 id="choitmauhihi">Taylor Swift</h1>
+    <p><strong>Nữ ca sĩ, nhạc sĩ tài năng – Biểu tượng âm nhạc thế giới</strong></p>
+  </header>
+
+  <!--  Thanh menu điều hướng -->
+  <nav>
+    <a href="#bio">🎤Giới thiệu</a>
+    <a href="#albums">🎶Album</a>
+    <a href="#gallery">📸Hình ảnh</a>
+    <a href="#playlist">🎵Playlist</a>
+  </nav>
+
+  <!--  Nội dung chính của trang -->
+  <main>
+
+    <!--  Phần giới thiệu ca sĩ -->
+    <section id="bio">
+      <h2>Giới thiệu 🐍</h2>
+      <p><strong>"Taylor Swift" (sinh ngày 13 tháng 12 năm 1989)</strong>
+        <hr> 
+Cô là một nữ ca sĩ kiêm nhạc sĩ sáng tác bài hát người Mỹ. Cô là người sở hữu phong cách sáng tác nhạc mang đậm chất tự sự, khả năng biến hóa không ngừng trong nghệ thuật và tầm ảnh hưởng văn hóa sâu rộng. Swift được đánh giá là một nhân vật tiêu biểu trong nền âm nhạc đại chúng và là tâm điểm thu hút mọi sự chú ý của công chúng.
+      </p>
+    </section>
+
+    <!--  Danh sách album nổi bật -->
+    <section id="albums">
+      <h2>Các album nổi bật 🎤</h2>
+      <div class="albums">
+
+        <!-- Mỗi album gồm ảnh + tên + thể loại -->
+        <div class="album">
+          <a href="https://music.apple.com/us/album/1989/1440935467?l=vi">
+            <img src="assets/img/album/Taylor_Swift1989.png" alt="1989 Album">
+          </a>
+          <p><strong>1989</strong> (2014) · Pop</p>
+        </div>
+
+        <div class="album">
+          <a href="https://music.apple.com/us/album/folklore-deluxe-version/1528111535?l=vi">
+            <img src="assets/img/album/TaylorSwiftFolkloreLPfront.jpg" alt="Folklore Album">
+          </a>
+          <p><strong>Folklore</strong> (2020) · Indie Folk</p>
+        </div>
+
+        <div class="album">
+          <a href="https://music.apple.com/us/album/midnights/159260351?l=vi">
+            <img src="assets/img/album/midnight.jpg" alt="Midnights Album">
+          </a>
+          <p><strong>Midnights</strong> (2022) · Pop</p>
+        </div>
+      </div>
+    </section>
+
+    <!--  Bộ sưu tập ảnh concert -->
+    <section id="gallery">
+      <h2>Concert: "The Eras Tour" 🎆</h2>
+
+      <!-- Hiệu ứng slideshow ảnh tự động (CSS animation) -->
+      <div class="gallery">
+        <img src="assets/img/Concert/Turn1.jpg" alt="Concert The_Eras_Tour (1)">
+        <img src="assets/img/Concert/Turn2.jpg" alt="Concert The_Eras_Tour (2)">
+        <img src="assets/img/Concert/Turn3.jpg" alt="Concert The_Eras_Tour (3)">
+      </div>
+    </section>
+
+    <!-- Phần nhúng playlist Spotify -->
+    <section id="playlist">
+      <h2>Playlist & Album mới 🎈</h2>
+      <p><strong>Spotify</strong></p>
+      <iframe id="spotify" src="https://open.spotify.com/embed/artist/06HL4z0CvFAxyc27GXpf02"></iframe>
+    </section>
+
+  </main>
+
+  <!--  Form đăng ký nhận tin tức -->
+  <div id="dangky">
+    <form action="https://open.spotify.com/embed/artist/06HL4z0CvFAxyc27GXpf02" method="post"> 
+      <legend>Đăng ký nhận tin tức mới nhất về "Ả rắn Thuý Loan 🐍"</legend>
+      <hr>
+
+      <!-- Nhập họ tên -->
+      <label for="name">Họ và Tên</label><br>
+      <input class="vien" type="text" id="name" name="name" required>
+      <hr>
+
+      <!-- Nhập email -->
+      <label for="email">Email</label><br>
+      <input class="vien" type="email" id="email" name="email" required><br><br>
+
+      <!-- Nút gửi -->
+      <input class="btn" type="submit" value="Đăng ký">
+    </form>
+  </div>
+
+  <!--  Chân trang -->
+  <footer>
+    © Thuý Loan Website · Designed by "Truong The Anh"
+  </footer>
+
+</body>
+</html>
